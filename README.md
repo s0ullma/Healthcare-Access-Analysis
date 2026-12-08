@@ -17,7 +17,6 @@ The goal is to identify counties with limited hospital availability and understa
 
 ## Tools and Methods
 - Python
-- Pandas
 - Data Cleaning
 - Data Visualization
 - Exploratory Data Analysis
