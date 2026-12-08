@@ -20,7 +20,7 @@ The goal is to identify counties with limited hospital availability and understa
 - Data Cleaning
 - Data Visualization
 - Exploratory Data Analysis
-- Logistic Regression Classification
+- Logistic
 
 ## Machine Learning
 A Logistic Regression Classification Model will be used to predict counties with low hospital availability.
