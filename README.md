@@ -22,12 +22,6 @@ The goal is to identify counties with limited hospital availability and understa
 - Exploratory Data Analysis
 - Logistic
 
-## Machine Learning
-A Logistic Regression Classification Model will be used to predict counties with low hospital availability.
-
-- 80% Training Data
-- 20% Testing Data
-- Evaluation Method: Accuracy
 
 ## Repository Structure
 - Datasets: Original and cleaned datasets.
