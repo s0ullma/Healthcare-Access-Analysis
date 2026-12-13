@@ -12,8 +12,10 @@ The goal is to identify counties with limited hospital availability and understa
 4. Can a machine learning model predict which counties have low hospital availability based on household income, health insurance coverage, and rural or urban location?
 
 ## Datasets
-- CMS Provider Data: https://data.cms.gov/provider-data/dataset/xubh-q36u
-- USDA Rural-Urban Continuum Codes: https://ers.usda.gov/data-products/rural-urban-continuum-codes
+CMS Provider Data: CMS Complications and Deaths – Hospital
+County Health Rankings: 2025 County Health Rankings Data
+USDA Rural-Urban Continuum Codes: USDA Rural-Urban Continuum Codes
+KFF Health Insurance Data: KFF State Health Facts
 
 ## Tools and Methods
 - Python
